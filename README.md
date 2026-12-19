@@ -70,8 +70,7 @@ Directivity (dB) = P3-P4
 
 ## Observation
 
-<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/3af65cd7-2fa3-4ebd-b248-f5798e7a4cb7" />
-
+<img width="1241" height="1280" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (6)" src="https://github.com/user-attachments/assets/77ab5b13-c57a-4f5c-b1b1-c4067b94f9f0" />
 
 
 ## Precautions
@@ -81,6 +80,9 @@ Directivity (dB) = P3-P4
 3. The directional coupler must be handled carefully while inserting it into the circuit.
 
 ---
+## Result 
+
+<img width="1280" height="607" alt="WhatsApp Image 2026-12-19 at 9 49 47 AM (7)" src="https://github.com/user-attachments/assets/71f28f97-3b8a-4355-8eba-22d82a265837" />
 
 ## Conclusion
 The directional coupler was studied successfully, and its working principle was verified. The coupling, isolation, directivity, and transmission characteristics were observed. Thus, the directional coupler was found to be useful for sampling and measuring microwave power in transmission systems.
